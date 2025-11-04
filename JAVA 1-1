@@ -1,0 +1,16 @@
+public class Student {
+    String name;
+    String id;
+    public Student(String name, String id) {
+    	this.name = name;
+    	this.id = id;
+    }
+    @Override
+    public String toString() {    
+    return "이름: " + name + ", 학번: " + id;
+    }
+	public static void main(String[] args) {
+        Student me = new Student("이재인", "2024100169");
+        System.out.println(me);
+	}
+}
